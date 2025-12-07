@@ -1,0 +1,23 @@
+{
+  "name": "@livia-peng/tracking-js",
+  "version": "1.0.3",
+  "description": "JS 埋点 SDK",
+  "main": "dist/index.esm.js",
+  "scripts": {
+    "build:esm": "rollup -c config/rollup.config.esm.js",
+    "build:cjs": "rollup -c config/rollup.config.cjs.js",
+    "build:umd": "rollup -c config/rollup.config.umd.js",
+    "build": "npm run build:esm && npm run build:cjs && npm run build:umd"
+  },
+  "keywords": [
+    "埋点"
+  ],
+  "author": "livia-peng",
+  "license": "ISC",
+  "dependencies": {
+    "rollup": "^3.26.0"
+  },
+  "files": [
+    "dist/**"
+  ]
+}
